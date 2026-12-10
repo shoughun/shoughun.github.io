@@ -1,41 +1,39 @@
 ---
 layout: default
 title: Services
-description: Comprehensive data solutions including database design, cloud infrastructure, ETL, analytics, and DevOps
+description: Database engineering, cloud modernization, data engineering, AI automation, custom software, and technology consulting.
 ---
 
 <section class="page-header">
     <div class="container">
-        <h1>Our Services</h1>
-        <p>Comprehensive data solutions tailored to your business needs</p>
+        <p class="eyebrow dark"><span></span> Our services</p>
+        <h1>Technology expertise.<br><em>Built for business.</em></h1>
+        <p>Practical engineering across the data and software systems that power modern organizations.</p>
     </div>
 </section>
 
-<section class="services-detail">
+<section class="section services-detail">
     <div class="container">
-        {% for service in site.data.services %}
-        <div class="service-detail-card">
-            <div class="service-detail-content">
-                <div class="service-icon-large">{{ service.icon }}</div>
+        <div class="service-detail-grid">
+            {% for service in site.data.services %}
+            <article class="service-detail-card">
+                <div class="detail-card-top"><span class="detail-icon">{{ service.icon }}</span><span class="detail-number">{{ forloop.index | prepend: '0' }}</span></div>
                 <h2>{{ service.title }}</h2>
                 <p class="service-description">{{ service.description }}</p>
                 {% if service.features %}
                 <ul class="service-features">
-                    {% for feature in service.features %}
-                    <li>{{ feature }}</li>
-                    {% endfor %}
+                    {% for feature in service.features %}<li>{{ feature }}</li>{% endfor %}
                 </ul>
                 {% endif %}
-            </div>
+            </article>
+            {% endfor %}
         </div>
-        {% endfor %}
     </div>
 </section>
 
 <section class="cta-section">
-    <div class="container">
-        <h2>Ready to Transform Your Data Strategy?</h2>
-        <p>Let's discuss how we can help your business leverage data for success.</p>
-        <a href="{{ '/contact' | relative_url }}" class="btn btn-primary">Get in Touch</a>
+    <div class="container cta-inner">
+        <div><p class="eyebrow"><span></span> Start a conversation</p><h2>Ready to strengthen your technology foundation?</h2></div>
+        <div><p>Tell us what you're trying to improve, replace, or build.</p><a href="{{ '/contact' | relative_url }}" class="btn btn-primary">Discuss Your Project <span>→</span></a></div>
     </div>
 </section>

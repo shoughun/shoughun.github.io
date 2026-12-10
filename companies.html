@@ -1,33 +1,26 @@
 ---
 layout: default
-title: Companies We Work With
-description: Trusted partners and clients of DBVON Data Solutions
+title: Industries
+description: DBVON technology expertise across healthcare, education, retail, financial services, agriculture, and small businesses.
 ---
 
 <section class="page-header">
     <div class="container">
-        <h1>Companies We Work With</h1>
-        <p>Proud to partner with leading organizations</p>
+        <p class="eyebrow dark"><span></span> Industries we support</p>
+        <h1>Technology for the way<br><em>your industry operates.</em></h1>
+        <p>Our approach adapts to the data, security, integration, and performance requirements of each environment.</p>
     </div>
 </section>
 
-<section class="companies-section">
+<section class="section industries-section">
     <div class="container">
-        <div class="companies-grid">
-            {% for company in site.data.companies %}
-            <div class="company-card">
-                <div class="company-logo">
-                    {% if company.logo %}
-                    <img src="{{ company.logo | relative_url }}" alt="{{ company.name }} logo">
-                    {% else %}
-                    <div class="company-placeholder">{{ company.name }}</div>
-                    {% endif %}
-                </div>
-                {% if company.description %}
-                <p class="company-description">{{ company.description }}</p>
-                {% endif %}
-            </div>
-            {% endfor %}
+        <div class="industry-grid">
+            <article><span>01</span><h3>Healthcare</h3><p>Secure, reliable systems for sensitive operational and clinical data.</p></article>
+            <article><span>02</span><h3>Education</h3><p>Connected platforms for information, administration, and reporting.</p></article>
+            <article><span>03</span><h3>Retail &amp; E-commerce</h3><p>Integrated data and commerce systems built for growth.</p></article>
+            <article><span>04</span><h3>Financial Services</h3><p>Performance, governance, and automation for critical workflows.</p></article>
+            <article><span>05</span><h3>Agriculture</h3><p>Data foundations for planning, operations, and reporting.</p></article>
+            <article><span>06</span><h3>Small &amp; Medium Businesses</h3><p>Right-sized technology that strengthens operations and reduces overhead.</p></article>
         </div>
     </div>
 </section>

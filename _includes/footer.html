@@ -1,21 +1,41 @@
 <footer class="site-footer">
     <div class="container">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>DBVON Data Solutions</h3>
-                <p>Professional data solutions and consulting services.</p>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="{{ '/' | relative_url }}" class="brand brand-footer">
+                    <span class="brand-mark" aria-hidden="true">D</span>
+                    <span class="brand-text"><strong>DBVON</strong><small>DATA SOLUTIONS</small></span>
+                </a>
+                <p>Engineering better data. Building smarter businesses through reliable, practical technology solutions.</p>
             </div>
+
             <div class="footer-section">
-                <h3>Quick Links</h3>
+                <h3>Services</h3>
                 <ul>
-                    {% for item in site.navigation %}
-                    <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
-                    {% endfor %}
+                    <li><a href="{{ '/services' | relative_url }}">Database Engineering</a></li>
+                    <li><a href="{{ '/services' | relative_url }}">Cloud Modernization</a></li>
+                    <li><a href="{{ '/services' | relative_url }}">Data Engineering</a></li>
+                    <li><a href="{{ '/services' | relative_url }}">AI &amp; Automation</a></li>
                 </ul>
             </div>
+
             <div class="footer-section">
-                <h3>Contact</h3>
-                <p>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="{{ '/team' | relative_url }}">About &amp; Team</a></li>
+                    <li><a href="{{ '/companies' | relative_url }}">Industries</a></li>
+                    <li><a href="{{ '/testimonials' | relative_url }}">Testimonials</a></li>
+                    <li><a href="{{ '/insights' | relative_url }}">Insights</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section footer-contact">
+                <h3>Start a conversation</h3>
+                <a class="footer-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
+                <div class="social-links">
+                    {% if site.social.linkedin_username %}<a href="https://www.linkedin.com/company/{{ site.social.linkedin_username }}" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>{% endif %}
+                    {% if site.social.github_username %}<a href="https://github.com/{{ site.social.github_username }}" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>{% endif %}
+                </div>
             </div>
         </div>
         <div class="footer-bottom">

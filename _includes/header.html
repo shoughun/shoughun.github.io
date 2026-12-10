@@ -1,25 +1,24 @@
 <header class="site-header">
-    <div class="container">
-        <div class="header-content">
-            <a href="{{ '/' | relative_url }}" class="logo">
-                <h1>DBVON Data Solutions</h1>
-            </a>
-            <nav class="main-nav" id="main-nav">
-                <ul>
-                    {% for item in site.navigation %}
-                    <li>
-                        <a href="{{ item.url | relative_url }}" {% if page.url == item.url %}class="active"{% endif %}>
-                            {{ item.title }}
-                        </a>
-                    </li>
-                    {% endfor %}
-                </ul>
-            </nav>
-            <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+    <div class="container header-container">
+        <a href="{{ '/' | relative_url }}" class="brand" aria-label="DBVON Data Solutions home">
+            <span class="brand-mark" aria-hidden="true">D</span>
+            <span class="brand-text"><strong>DBVON</strong><small>DATA SOLUTIONS</small></span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+            <ul>
+                {% for item in site.navigation %}
+                <li>
+                    <a href="{{ item.url | relative_url }}"{% if page.url == item.url or (item.url == '/' and page.url == '/index.html') %} class="active"{% endif %}>{{ item.title }}</a>
+                </li>
+                {% endfor %}
+            </ul>
+        </nav>
+
+        <a href="{{ '/contact' | relative_url }}" class="nav-cta">Let's Talk</a>
+
+        <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+            <span></span><span></span><span></span>
+        </button>
     </div>
 </header>

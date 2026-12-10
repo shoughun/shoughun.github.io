@@ -1,0 +1,37 @@
+---
+layout: default
+title: Insights
+description: Technical insights and company updates from DBVON Data Solutions.
+---
+
+<section class="page-header">
+    <div class="container">
+        <p class="eyebrow dark"><span></span> Insights</p>
+        <h1>Ideas for stronger<br><em>data foundations.</em></h1>
+        <p>Technical perspectives on databases, cloud platforms, automation, and modern software systems.</p>
+    </div>
+</section>
+
+<section class="section insights-section">
+    <div class="container">
+        {% assign posts = site.posts %}
+        {% if posts.size > 0 %}
+        <div class="insights-grid">
+            {% for post in posts %}
+            <article class="insight-card">
+                <p class="insight-meta">{{ post.categories | first | default: "Insight" }} · {{ post.date | date: "%B %-d, %Y" }}</p>
+                <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+                <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
+                <a class="text-link" href="{{ post.url | relative_url }}">Read Article <span>→</span></a>
+            </article>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div class="insights-empty">
+            <span>DB</span>
+            <h2>Technical insights are on the way.</h2>
+            <p>We’re preparing practical articles on database engineering, cloud modernization, data platforms, and automation.</p>
+        </div>
+        {% endif %}
+    </div>
+</section>

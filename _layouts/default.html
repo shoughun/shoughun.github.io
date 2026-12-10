@@ -3,20 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-    <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
-    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+    <meta name="theme-color" content="#101B35">
     {% seo %}
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "DBVON Data Solutions",
+      "url": "https://dbvon.com",
+      "email": "{{ site.email }}",
+      "description": "Database engineering, cloud modernization, data engineering, custom software development, AI integration, and technology consulting.",
+      "areaServed": "United States"
+    }
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     {% include header.html %}
-    
-    <main>
+
+    <main id="main-content">
         {{ content }}
     </main>
-    
+
     {% include footer.html %}
-    
+
     <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>
 </html>

@@ -1,13 +1,14 @@
 ---
 layout: default
 title: Testimonials
-description: Client testimonials and success stories from DBVON Data Solutions
+description: Client perspectives on DBVON Data Solutions engagements.
 ---
 
 <section class="page-header">
     <div class="container">
-        <h1>Client Testimonials</h1>
-        <p>Hear from businesses we've helped transform their data infrastructure</p>
+        <p class="eyebrow dark"><span></span> Testimonials</p>
+        <h1>Technology should make<br><em>business simpler.</em></h1>
+        <p>Perspectives from organizations that have worked with DBVON on data and technology challenges.</p>
     </div>
 </section>
 
@@ -16,16 +17,8 @@ description: Client testimonials and success stories from DBVON Data Solutions
         <div class="testimonials-list">
             {% for testimonial in site.data.testimonials %}
             <div class="testimonial-full-card">
-                <div class="testimonial-quote">"{{ testimonial.quote }}"</div>
-                <div class="testimonial-author">
-                    <div class="author-info">
-                        <strong>{{ testimonial.name }}</strong>
-                        <span class="author-company">{{ testimonial.company }}</span>
-                        {% if testimonial.role %}
-                        <span class="author-role">{{ testimonial.role }}</span>
-                        {% endif %}
-                    </div>
-                </div>
+                <div class="testimonial-quote">“{{ testimonial.quote }}”</div>
+                <div class="testimonial-author"><div class="author-info"><strong>{{ testimonial.name }}</strong><span class="author-company">{{ testimonial.company }}</span>{% if testimonial.role %}<span class="author-role">{{ testimonial.role }}</span>{% endif %}</div></div>
             </div>
             {% endfor %}
         </div>

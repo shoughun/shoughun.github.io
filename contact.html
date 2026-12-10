@@ -1,62 +1,44 @@
 ---
 layout: default
 title: Contact Us
-description: Get in touch with DBVON Data Solutions for your data consulting needs
+description: Discuss your database, cloud, data engineering, software, or automation project with DBVON.
 ---
 
-<section class="page-header">
+<section class="page-header contact-page-header">
     <div class="container">
-        <h1>Contact Us</h1>
-        <p>Let's discuss how we can help transform your data strategy</p>
+        <p class="eyebrow dark"><span></span> Contact DBVON</p>
+        <h1>Tell us what you're<br><em>working to solve.</em></h1>
     </div>
 </section>
 
-<section class="contact-section">
-    <div class="container">
-        <div class="contact-wrapper">
-            <div class="contact-info">
-                <h2>Get in Touch</h2>
-                <p>We're here to help you unlock the power of your data. Reach out to discuss your project needs.</p>
-                
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <strong>Email:</strong>
-                        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
-                    </div>
+<section class="section contact-section">
+    <div class="container contact-wrapper">
+        <aside class="contact-info">
+            <p class="eyebrow dark"><span></span> Start a conversation</p>
+            <h2>Let’s discuss your project.</h2>
+            <p>Share a little about your goals, environment, and technology challenges. We’ll follow up to explore the best next step.</p>
+            <div class="contact-details">
+                <div class="contact-item"><span>Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+                <div class="contact-item"><span>Company</span><strong>DBVON Data Solutions</strong></div>
+            </div>
+        </aside>
+
+        <div class="contact-form-wrapper">
+            <form id="contact-form" class="contact-form" action="https://formspree.io/f/mrearoqd" method="POST">
+                <div class="form-grid">
+                    <div class="form-group"><label for="name">Full Name *</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+                    <div class="form-group"><label for="email">Business Email *</label><input type="email" id="email" name="email" autocomplete="email" required></div>
                 </div>
-            </div>
-            
-            <div class="contact-form-wrapper">
-                <form id="contact-form" class="contact-form" action="https://formspree.io/f/mrearoqd" method="POST">
-                    <div class="form-group">
-                        <label for="name">Name *</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="email">Email *</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="subject">Subject *</label>
-                        <input type="text" id="subject" name="subject" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="message">Message *</label>
-                        <textarea id="message" name="message" rows="6" required></textarea>
-                    </div>
-                    
-                    <input type="hidden" name="_to" value="{{ site.email }}">
-                    <input type="hidden" name="_subject" value="Contact Form Submission from DBVON Website">
-                    <input type="text" name="_gotcha" style="display:none">
-                    
-                    <div id="form-messages"></div>
-                    
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                </form>
-            </div>
+                <div class="form-grid">
+                    <div class="form-group"><label for="company">Company</label><input type="text" id="company" name="company" autocomplete="organization"></div>
+                    <div class="form-group"><label for="service">Service of Interest *</label><select id="service" name="service" required><option value="" selected disabled>Select a service</option><option>Database Engineering &amp; Administration</option><option>Cloud &amp; Database Modernization</option><option>Data Engineering &amp; Analytics</option><option>AI &amp; Business Automation</option><option>Custom Software Development</option><option>Technology Consulting</option></select></div>
+                </div>
+                <div class="form-group"><label for="message">Project Details *</label><textarea id="message" name="project_details" rows="6" required></textarea></div>
+                <input type="hidden" name="_subject" value="DBVON website project inquiry">
+                <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-label="Leave empty">
+                <div id="form-messages" role="status" aria-live="polite"></div>
+                <button type="submit" class="btn btn-primary">Send Project Inquiry <span>→</span></button>
+            </form>
         </div>
     </div>
 </section>

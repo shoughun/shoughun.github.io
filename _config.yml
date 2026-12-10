@@ -1,6 +1,6 @@
 # Site Settings
 title: DBVON Data Solutions
-description: Professional data solutions, database design, cloud infrastructure, and analytics consulting
+description: Engineering better data and building smarter businesses through database engineering, cloud modernization, data platforms, custom software, and automation
 url: https://dbvon.com
 baseurl: ""
 email: sandy.n.pabilonia@gmail.com
@@ -12,6 +12,7 @@ theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 # Navigation
 navigation:
@@ -19,16 +20,16 @@ navigation:
     url: /
   - title: Services
     url: /services
-  - title: Team
-    url: /team
-  - title: Testimonials
-    url: /testimonials
-  - title: Companies
+  - title: Solutions
     url: /companies
+  - title: About
+    url: /team
+  - title: Insights
+    url: /insights
   - title: Contact
     url: /contact
 
-# Social (optional)
+# Social
 social:
   github_username: shoughun
   linkedin_username: dbvon

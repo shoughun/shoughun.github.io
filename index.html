@@ -1,57 +1,137 @@
 ---
 layout: default
 title: Home
-description: Professional data solutions, database design, cloud infrastructure, and analytics consulting
+description: DBVON provides database engineering, cloud modernization, data engineering, custom software, and AI-powered business automation.
 ---
 
-<section class="hero">
-    <div class="container">
-        <div class="hero-content">
-            <h1 class="hero-title">DBVON Data Solutions</h1>
-            <p class="hero-tagline">Transforming Data into Strategic Insights</p>
-            <p class="hero-description">
-                Expert consulting in database design, cloud data solutions, ETL processes, 
-                and data analytics. We help businesses unlock the power of their data.
-            </p>
-            <div class="hero-cta">
-                <a href="{{ '/contact' | relative_url }}" class="btn btn-primary">Contact Us</a>
-                <a href="{{ '/services' | relative_url }}" class="btn btn-secondary">Our Services</a>
+<section class="hero-home">
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <p class="eyebrow"><span></span> Technology consulting &amp; engineering</p>
+            <h1>Engineering Better Data.<br><em>Building Smarter Businesses.</em></h1>
+            <p class="hero-lead">From database architecture and cloud modernization to intelligent automation, DBVON helps businesses build reliable technology foundations and turn complex challenges into practical solutions.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="{{ '/contact' | relative_url }}">Discuss Your Project <span aria-hidden="true">→</span></a>
+                <a class="btn btn-secondary" href="{{ '/services' | relative_url }}">Explore Our Services</a>
             </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Abstract data infrastructure illustration">
+            <div class="visual-grid"></div>
+            <div class="pipeline pipeline-one"><i></i><span>DATA</span></div>
+            <div class="pipeline pipeline-two"><i></i><span>CLOUD</span></div>
+            <div class="pipeline pipeline-three"><i></i><span>AI</span></div>
+            <div class="data-node node-db"><span>DB</span><small>Databases</small></div>
+            <div class="data-node node-cloud"><span>↗</span><small>Cloud</small></div>
+            <div class="data-node node-ai"><span>AI</span><small>Automation</small></div>
         </div>
     </div>
 </section>
 
-<section class="services-preview">
+<section class="technology-strip" aria-label="Technology expertise">
+    <div class="container tech-row">
+        <span>Microsoft SQL Server</span><span>PostgreSQL</span><span>MySQL</span><span>AWS</span><span>Microsoft Azure</span><span>Python</span><span>Docker</span><span>AI &amp; Automation</span>
+    </div>
+</section>
+
+<section class="section services-home">
     <div class="container">
-        <h2 class="section-title">Our Core Services</h2>
+        <div class="section-heading">
+            <div><p class="eyebrow dark"><span></span> What we do</p><h2>Technology Solutions Built Around Your Business.</h2></div>
+            <a class="text-link" href="{{ '/services' | relative_url }}">View all services <span>→</span></a>
+        </div>
+
         <div class="services-grid">
-            {% for service in site.data.services limit: 4 %}
-            <div class="service-card">
-                <div class="service-icon">{{ service.icon }}</div>
-                <h3>{{ service.title }}</h3>
-                <p>{{ service.description }}</p>
-            </div>
-            {% endfor %}
-        </div>
-        <div class="text-center">
-            <a href="{{ '/services' | relative_url }}" class="btn btn-outline">View All Services</a>
+            <article class="service-card"><div class="service-number">01</div><div class="line-icon">▦</div><h3>Database Engineering &amp; Administration</h3><p>Architecture, performance optimization, monitoring, and maintenance for dependable data platforms.</p><a href="{{ '/services' | relative_url }}">Learn More <span>→</span></a></article>
+            <article class="service-card"><div class="service-number">02</div><div class="line-icon">☁</div><h3>Cloud &amp; Database Modernization</h3><p>AWS and Azure migration strategies that improve scalability, resilience, and infrastructure efficiency.</p><a href="{{ '/services' | relative_url }}">Learn More <span>→</span></a></article>
+            <article class="service-card"><div class="service-number">03</div><div class="line-icon">⌁</div><h3>Data Engineering &amp; Analytics</h3><p>ETL/ELT pipelines, data warehousing, integration, and reporting built for decision-making.</p><a href="{{ '/services' | relative_url }}">Learn More <span>→</span></a></article>
+            <article class="service-card"><div class="service-number">04</div><div class="line-icon">◎</div><h3>AI &amp; Business Automation</h3><p>Practical AI integration and workflow automation that reduce friction across business processes.</p><a href="{{ '/services' | relative_url }}">Learn More <span>→</span></a></article>
+            <article class="service-card"><div class="service-number">05</div><div class="line-icon">&lt;/&gt;</div><h3>Custom Software Development</h3><p>Secure web applications, APIs, integrations, and backend systems tailored to operational needs.</p><a href="{{ '/services' | relative_url }}">Learn More <span>→</span></a></article>
+            <article class="service-card"><div class="service-number">06</div><div class="line-icon">◇</div><h3>Technology Consulting</h3><p>Architecture assessments, modernization planning, and clear technology recommendations.</p><a href="{{ '/services' | relative_url }}">Learn More <span>→</span></a></article>
         </div>
     </div>
 </section>
 
-<section class="testimonials-preview">
-    <div class="container">
-        <h2 class="section-title">What Our Clients Say</h2>
-        <div class="testimonials-grid">
-            {% for testimonial in site.data.testimonials limit: 3 %}
-            <div class="testimonial-card">
-                <div class="testimonial-quote">"{{ testimonial.quote }}"</div>
-                <div class="testimonial-author">
-                    <strong>{{ testimonial.name }}</strong>
-                    <span>{{ testimonial.company }}</span>
-                </div>
+<section class="section why-section">
+    <div class="container why-grid">
+        <div class="why-visual">
+            <div class="metric-card"><span>Reliable</span><strong>Architecture</strong><div class="metric-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="center-core">DBVON</div>
+        </div>
+        <div class="why-copy">
+            <p class="eyebrow dark"><span></span> Why DBVON</p>
+            <h2>Practical Engineering.<br>Measurable Business Value.</h2>
+            <p>We connect technology decisions to real operational outcomes—without unnecessary complexity.</p>
+            <div class="differentiators">
+                <div><span>01</span><strong>Engineering-first approach</strong></div>
+                <div><span>02</span><strong>Solutions tailored to requirements</strong></div>
+                <div><span>03</span><strong>Scalable, maintainable architectures</strong></div>
+                <div><span>04</span><strong>Performance and reliability</strong></div>
+                <div><span>05</span><strong>Transparent communication</strong></div>
+                <div><span>06</span><strong>Cost-conscious decisions</strong></div>
             </div>
+        </div>
+    </div>
+</section>
+
+<section class="section industries-section">
+    <div class="container">
+        <div class="section-heading compact"><div><p class="eyebrow dark"><span></span> Industries</p><h2>Expertise Across Complex,<br>High-Value Environments.</h2></div></div>
+        <div class="industry-grid">
+            <article><span>01</span><h3>Healthcare</h3><p>Secure, reliable systems for sensitive operational and clinical data.</p></article>
+            <article><span>02</span><h3>Education</h3><p>Connected platforms for information, administration, and reporting.</p></article>
+            <article><span>03</span><h3>Retail &amp; E-commerce</h3><p>Integrated data and commerce systems built for growth.</p></article>
+            <article><span>04</span><h3>Financial Services</h3><p>Performance, governance, and automation for critical workflows.</p></article>
+            <article><span>05</span><h3>Agriculture</h3><p>Data foundations for planning, operations, and reporting.</p></article>
+            <article><span>06</span><h3>Small &amp; Medium Businesses</h3><p>Right-sized technology that strengthens operations and reduces overhead.</p></article>
+        </div>
+    </div>
+</section>
+
+<section class="section approach-section">
+    <div class="container">
+        <div class="section-heading compact"><div><p class="eyebrow dark"><span></span> Our approach</p><h2>From Challenge to Capability.</h2></div></div>
+        <div class="process-grid">
+            <article><span class="process-number">01</span><h3>Discover</h3><p>Understand business objectives and technical challenges.</p></article>
+            <article><span class="process-number">02</span><h3>Architect</h3><p>Design the right secure, scalable technical solution.</p></article>
+            <article><span class="process-number">03</span><h3>Engineer</h3><p>Develop, integrate, test, and implement the solution.</p></article>
+            <article><span class="process-number">04</span><h3>Optimize</h3><p>Monitor, improve, and support the technology over time.</p></article>
+        </div>
+    </div>
+</section>
+
+<section class="section insights-home">
+    <div class="container">
+        <div class="section-heading">
+            <div><p class="eyebrow dark"><span></span> Featured insights</p><h2>Practical Perspectives on Modern Technology.</h2></div>
+            <a class="text-link" href="{{ '/insights' | relative_url }}">View all insights <span>→</span></a>
+        </div>
+        {% assign posts = site.posts %}
+        {% if posts.size > 0 %}
+        <div class="insights-grid">
+            {% for post in posts limit: 3 %}
+            <article class="insight-card">
+                <p class="insight-meta">{{ post.categories | first | default: "Insight" }} · {{ post.date | date: "%B %-d, %Y" }}</p>
+                <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+                <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
+                <a class="text-link" href="{{ post.url | relative_url }}">Read Article <span>→</span></a>
+            </article>
             {% endfor %}
         </div>
+        {% else %}
+        <div class="insights-coming-soon">
+            <div><strong>DB</strong></div>
+            <p>Technical articles on databases, cloud platforms, data engineering, and automation are coming soon.</p>
+            <a class="text-link" href="{{ '/insights' | relative_url }}">Visit Insights <span>→</span></a>
+        </div>
+        {% endif %}
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container cta-inner">
+        <div><p class="eyebrow"><span></span> Start a conversation</p><h2>Let's Build Something That Moves Your Business Forward.</h2></div>
+        <div><p>Whether you're modernizing a database, improving your cloud infrastructure, or automating business processes, let's discuss how DBVON can help.</p><a class="btn btn-primary" href="{{ '/contact' | relative_url }}">Start a Conversation <span>→</span></a></div>
     </div>
 </section>
